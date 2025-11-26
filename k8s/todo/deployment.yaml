@@ -15,6 +15,7 @@ spec:
     spec:
       containers:
         - name: todo-service
-          image: your-dockerhub-username/todo-service:latest
+          image: dannyaworku/todo-service:latest
           ports:
             - containerPort: 8080
+
